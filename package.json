@@ -16,7 +16,7 @@
     "fake-indexeddb": "^6.2.5"
   },
   "description": "PikPak year organizer with batch operations and resumable tasks",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
     "url": "https://github.com/lynchONE/PikpakTool.git"
